@@ -1,0 +1,7 @@
+# プロジェクト依存パッケージ
+# 使用例:
+# requests>=2.28.0
+# numpy>=1.24.0
+opencv-python==4.9.0.80
+numpy
+Pillow
